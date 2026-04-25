@@ -1,0 +1,1123 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-business-ops",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "business_ops",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "freee-freee-mcp",
+      "source": {
+        "source": "github",
+        "repo": "freee/freee-mcp"
+      },
+      "description": "Skill for integrating with Freee accounting platform, enabling automated financial data access and transaction management.",
+      "category": "business_ops",
+      "tags": [
+        "accounting-integration",
+        "financial-automation",
+        "api",
+        "freee",
+        "accounting",
+        "financial-management",
+        "api-integration",
+        "automation"
+      ]
+    },
+    {
+      "name": "layer-fi-bookkeeper-skill",
+      "source": {
+        "source": "github",
+        "repo": "Layer-Fi/bookkeeper-skill"
+      },
+      "description": "AI skill for financial record-keeping and accounting tasks using Claude Code.",
+      "category": "business_ops",
+      "tags": [
+        "finance",
+        "accounting",
+        "bookkeeping",
+        "records",
+        "skill"
+      ]
+    },
+    {
+      "name": "marketcalls-openalgo-claude-plugin",
+      "source": {
+        "source": "github",
+        "repo": "marketcalls/openalgo-claude-plugin"
+      },
+      "description": "Claude Code plugin for algorithmic trading with support for 25+ Indian brokers and market operations.",
+      "category": "business_ops",
+      "tags": [
+        "algorithmic-trading",
+        "finance",
+        "broker-integration",
+        "trading",
+        "algo",
+        "openalgo",
+        "brokers"
+      ]
+    },
+    {
+      "name": "eronred-aso-skills-9",
+      "source": {
+        "source": "github",
+        "repo": "eronred/aso-skills"
+      },
+      "description": "App Store Optimization skill for localizing app store listings across multiple languages and markets to improve discoverability and conversion.",
+      "category": "business_ops",
+      "tags": [
+        "app-marketing",
+        "localization",
+        "store-optimization",
+        "app-store",
+        "aso",
+        "mobile",
+        "optimization"
+      ]
+    },
+    {
+      "name": "longbridge-developers",
+      "source": {
+        "source": "github",
+        "repo": "longbridge/developers"
+      },
+      "description": "Integration skills for Longbridge financial API and trading platform connectivity.",
+      "category": "business_ops",
+      "tags": [
+        "finance-api",
+        "trading-integration",
+        "brokerage",
+        "longbridge",
+        "trading",
+        "api",
+        "finance",
+        "integration"
+      ]
+    },
+    {
+      "name": "buluslan-ecommerce-competitor-analyzer",
+      "source": {
+        "source": "github",
+        "repo": "buluslan/ecommerce-competitor-analyzer"
+      },
+      "description": "Claude skill for analyzing competitor e-commerce strategies, pricing, and market positioning.",
+      "category": "business_ops",
+      "tags": [
+        "market-analysis",
+        "competitive-intelligence",
+        "ecommerce",
+        "competitor",
+        "analysis",
+        "market",
+        "research"
+      ]
+    },
+    {
+      "name": "dnvriend-aws-bedrock-cost-tool",
+      "source": {
+        "source": "github",
+        "repo": "dnvriend/aws-bedrock-cost-tool"
+      },
+      "description": "Professional CLI tool for analyzing AWS Bedrock model costs with comprehensive reporting and visualization. Essential for cost optimization and budgeting.",
+      "category": "business_ops",
+      "tags": [
+        "cost-analysis",
+        "aws-tools",
+        "budgeting",
+        "aws",
+        "bedrock",
+        "cost",
+        "analysis",
+        "reporting"
+      ]
+    },
+    {
+      "name": "gmgnai-gmgn-skills-3",
+      "source": {
+        "source": "github",
+        "repo": "gmgnai/gmgn-skills"
+      },
+      "description": "Agent skill for analyzing and tracking token data through GMGN platform. Enables real-time monitoring of token metrics, holders, and market activity.",
+      "category": "business_ops",
+      "tags": [
+        "token-analysis",
+        "finance",
+        "monitoring",
+        "gmgn",
+        "token",
+        "crypto",
+        "analytics"
+      ]
+    },
+    {
+      "name": "okx-agent-skills-4",
+      "source": {
+        "source": "github",
+        "repo": "okx/agent-skills"
+      },
+      "description": "Access staking and yield farming opportunities for cryptocurrency holdings on OKX.",
+      "category": "business_ops",
+      "tags": [
+        "staking",
+        "defi",
+        "yield",
+        "okx",
+        "earn"
+      ]
+    },
+    {
+      "name": "destinydesigner-okxapi-claude-plugin",
+      "source": {
+        "source": "github",
+        "repo": "destinydesigner/okxapi-claude-plugin"
+      },
+      "description": "Claude plugin for integrating OKX cryptocurrency exchange API. Enables crypto trading data queries and analysis within Claude.",
+      "category": "business_ops",
+      "tags": [
+        "finance-api",
+        "crypto-integration",
+        "market-data",
+        "crypto",
+        "exchange",
+        "api",
+        "okx",
+        "trading"
+      ]
+    },
+    {
+      "name": "fluxa-agent-payment-fluxa-ai-wallet-mcp",
+      "source": {
+        "source": "github",
+        "repo": "fluxa-agent-payment/fluxa-ai-wallet-mcp"
+      },
+      "description": "Agent skill for managing cryptocurrency wallets, payment processing, and financial transactions within AI agent workflows.",
+      "category": "business_ops",
+      "tags": [
+        "crypto-integration",
+        "payment-processing",
+        "wallet",
+        "payment",
+        "crypto",
+        "financial",
+        "agent-integration"
+      ]
+    },
+    {
+      "name": "binance-binance-skills-hub-9",
+      "source": {
+        "source": "github",
+        "repo": "binance/binance-skills-hub"
+      },
+      "description": "Access Binance spot trading capabilities including real-time market data, order placement, and portfolio management through API integration.",
+      "category": "business_ops",
+      "tags": [
+        "trading-api",
+        "crypto-exchange",
+        "order-management",
+        "binance",
+        "trading",
+        "spot",
+        "cryptocurrency",
+        "api"
+      ]
+    },
+    {
+      "name": "kukapay-crypto-skills",
+      "source": {
+        "source": "github",
+        "repo": "kukapay/crypto-skills"
+      },
+      "description": "Skill for developing and analyzing cryptocurrency trading strategies and market analysis.",
+      "category": "business_ops",
+      "tags": [
+        "finance",
+        "trading-tools",
+        "analysis",
+        "cryptocurrency",
+        "trading",
+        "strategy"
+      ]
+    },
+    {
+      "name": "uniswap-uniswap-ai",
+      "source": {
+        "source": "github",
+        "repo": "uniswap/uniswap-a"
+      },
+      "description": "Integrates Uniswap decentralized exchange functionality with AI agents, enabling automated token swap operations through natural language commands.",
+      "category": "business_ops",
+      "tags": [
+        "crypto-trading",
+        "defi-integration",
+        "automation",
+        "uniswap",
+        "defi",
+        "crypto",
+        "token-swap",
+        "trading"
+      ]
+    },
+    {
+      "name": "nbashaw-claude-cs",
+      "source": {
+        "source": "github",
+        "repo": "nbashaw/claude-cs"
+      },
+      "description": "Claude Code skill for building custom customer support automation systems and chatbots tailored to your company's needs.",
+      "category": "business_ops",
+      "tags": [
+        "automation",
+        "customer-service",
+        "chatbot",
+        "customer-support",
+        "support-system",
+        "business"
+      ]
+    },
+    {
+      "name": "mailerlite-mailerlite-skills",
+      "source": {
+        "source": "github",
+        "repo": "mailerlite/mailerlite-skills"
+      },
+      "description": "Claude Code plugin providing MailerLite email marketing automation and campaign management capabilities.",
+      "category": "business_ops",
+      "tags": [
+        "email-marketing",
+        "marketing-automation",
+        "campaign-management",
+        "mailerlite",
+        "campaigns",
+        "automation",
+        "marketing"
+      ]
+    },
+    {
+      "name": "anthropics-financial-services-plugins-1",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/financial-services-plugins"
+      },
+      "description": "Research tool for equity analysis and investment insights. Supports financial professionals in conducting comprehensive stock analysis.",
+      "category": "business_ops",
+      "tags": [
+        "financial-research",
+        "equity-analysis",
+        "investment",
+        "equity",
+        "research",
+        "finance",
+        "investing",
+        "analysis"
+      ]
+    },
+    {
+      "name": "quant-sentiment-ai-claude-equity-research",
+      "source": {
+        "source": "github",
+        "repo": "quant-sentiment-ai/claude-equity-research"
+      },
+      "description": "Institutional-grade equity research tool generating professional buy/sell recommendations with fundamental analysis, technical indicators, and risk assessment for investment decisions.",
+      "category": "business_ops",
+      "tags": [
+        "financial-research",
+        "investment-analysis",
+        "equity-research",
+        "financial-analysis",
+        "recommendations",
+        "technical-analysis",
+        "risk"
+      ]
+    },
+    {
+      "name": "openspp-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "OpenSPP/claude-plugins"
+      },
+      "description": "Claude Code plugins for OpenSPP and Odoo development, customization, and integration.",
+      "category": "business_ops",
+      "tags": [
+        "erp-dev",
+        "odoo-integration",
+        "business-tools",
+        "openspp",
+        "odoo",
+        "claude-code",
+        "development",
+        "plugins"
+      ]
+    },
+    {
+      "name": "arman-kudaibergenov-1c-ai-development-kit-2",
+      "source": {
+        "source": "github",
+        "repo": "Arman-Kudaibergenov/1c-ai-development-k"
+      },
+      "description": "AI skill for precision editing of 1C:Enterprise configurations, including adding/removing objects, modifying properties, and managing roles.",
+      "category": "business_ops",
+      "tags": [
+        "business-automation",
+        "config-management",
+        "erp-system",
+        "1c",
+        "configuration",
+        "editing",
+        "properties",
+        "roles"
+      ]
+    },
+    {
+      "name": "dutstech-ceoralph",
+      "source": {
+        "source": "github",
+        "repo": "DUTSTECH/ceoralph"
+      },
+      "description": "Executive-level AI assistant plugin—high-level strategic decision support and business intelligence.",
+      "category": "business_ops",
+      "tags": [
+        "business-intelligence",
+        "strategic-assistant",
+        "executive-tool",
+        "executive",
+        "business",
+        "strategy",
+        "intelligence",
+        "assistant"
+      ]
+    },
+    {
+      "name": "shipshitdev-library",
+      "source": {
+        "source": "github",
+        "repo": "shipshitdev/library"
+      },
+      "description": "Specializes in finance and operations strategy. Assists with financial planning, budgeting, and operational efficiency for organizations.",
+      "category": "business_ops",
+      "tags": [
+        "finance-management",
+        "operations-strategy",
+        "business-consulting",
+        "finance",
+        "operations",
+        "budgeting",
+        "strategy",
+        "expert"
+      ]
+    },
+    {
+      "name": "aojdevstudio-finance-guru",
+      "source": {
+        "source": "github",
+        "repo": "aojdevstudio/finance-guru"
+      },
+      "description": "Generate and analyze financial reports. Useful for budget tracking, expense analysis, and financial planning for nonprofit operations.",
+      "category": "business_ops",
+      "tags": [
+        "financial-analysis",
+        "reporting",
+        "budget-management",
+        "finance",
+        "budget-tracking",
+        "accounting"
+      ]
+    },
+    {
+      "name": "joellewis-finance-skills",
+      "source": {
+        "source": "github",
+        "repo": "JoelLewis/finance_skills"
+      },
+      "description": "81 financial domain skills across investment management, compliance, advisory, trading, and operations for institutional teams.",
+      "category": "business_ops",
+      "tags": [
+        "financial-services",
+        "compliance",
+        "portfolio-management",
+        "finance",
+        "investment",
+        "trading",
+        "advisory",
+        "operations"
+      ]
+    },
+    {
+      "name": "whawkinsiv-solo-founder-superpowers",
+      "source": {
+        "source": "github",
+        "repo": "whawkinsiv/solo-founder-superpowers"
+      },
+      "description": "Optimized skillset for non-technical founders building SaaS with Lovable, Replit, and Claude Code. Covers lean startup workflows and rapid prototyping.",
+      "category": "business_ops",
+      "tags": [
+        "founder-skills",
+        "saas-development",
+        "no-code-tools",
+        "saas-building",
+        "no-code",
+        "founder-toolkit",
+        "rapid-prototyping",
+        "bootstrapped-startups"
+      ]
+    },
+    {
+      "name": "lawvable-awesome-legal-skills",
+      "source": {
+        "source": "github",
+        "repo": "lawvable/awesome-legal-skills"
+      },
+      "description": "Curated collection of agent skills for automating legal work, providing tools for contract review, research, and compliance tasks.",
+      "category": "business_ops",
+      "tags": [
+        "legal-automation",
+        "skill-collection",
+        "compliance",
+        "legal",
+        "automation",
+        "skills",
+        "contracts"
+      ]
+    },
+    {
+      "name": "himself65-finance-skills",
+      "source": {
+        "source": "github",
+        "repo": "himself65/finance-skills"
+      },
+      "description": "Fetch and process financial market data from Yahoo Finance API for investment analysis, charting, and portfolio tracking.",
+      "category": "business_ops",
+      "tags": [
+        "finance",
+        "data-integration",
+        "api",
+        "yfinance",
+        "market data",
+        "stocks",
+        "analysis"
+      ]
+    },
+    {
+      "name": "rkiding-awesome-finance-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "rkiding/awesome-finance-skills"
+      },
+      "description": "AI skill for aggregating and analyzing financial news and market intelligence from AlphaEar feeds to inform investment decisions.",
+      "category": "business_ops",
+      "tags": [
+        "financial-news",
+        "market-intelligence",
+        "research",
+        "news",
+        "finance",
+        "market intelligence",
+        "analysis"
+      ]
+    },
+    {
+      "name": "yangliu2060-smith-skills",
+      "source": {
+        "source": "github",
+        "repo": "yangliu2060/smith--skills"
+      },
+      "description": "Real-time social media trend monitoring and analysis, tracking emerging topics and sentiment across platforms for market research.",
+      "category": "business_ops",
+      "tags": [
+        "social-listening",
+        "trend-analysis",
+        "social-media",
+        "trend-monitoring",
+        "market-research",
+        "sentiment-analysis"
+      ]
+    },
+    {
+      "name": "erichowens-some-claude-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "erichowens/some_claude_skills"
+      },
+      "description": "Evaluate whether users will want your product by analyzing market positioning, emotional resonance, trust signals, and value proposition clarity. Ideal for landing page reviews, messaging strategy, and conversion optimization.",
+      "category": "business_ops",
+      "tags": [
+        "product-strategy",
+        "marketing-analysis",
+        "messaging",
+        "product-desirability",
+        "market-positioning",
+        "value-proposition",
+        "conversion-optimization",
+        "messaging-strategy",
+        "appeal-analysis"
+      ]
+    },
+    {
+      "name": "seedprod-evidence-based-marketing",
+      "source": {
+        "source": "github",
+        "repo": "seedprod/evidence-based-marketin"
+      },
+      "description": "Research-backed marketing skills with academic citations for AI agents, grounded in scientific marketing methodologies.",
+      "category": "business_ops",
+      "tags": [
+        "marketing-research",
+        "evidence-based-practices",
+        "academic-rigor",
+        "marketing",
+        "research-backed",
+        "academic",
+        "evidence-based",
+        "ai-agents"
+      ]
+    },
+    {
+      "name": "walkerhi11-mediabuy-plugins",
+      "source": {
+        "source": "github",
+        "repo": "WalkerHi11/mediabuy-plugins"
+      },
+      "description": "Professional plugin marketplace for media buying operations featuring 16 configured plugins for advertising workflows.",
+      "category": "business_ops",
+      "tags": [
+        "media-planning",
+        "advertising",
+        "operations",
+        "media-buying",
+        "campaigns",
+        "marketplace",
+        "plugins"
+      ]
+    },
+    {
+      "name": "amekala-ads-mcp",
+      "source": {
+        "source": "github",
+        "repo": "amekala/ads-mcp"
+      },
+      "description": "100+ tools for managing Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads with campaign creation, performance analysis, keyword research, and budget optimization.",
+      "category": "business_ops",
+      "tags": [
+        "paid-media",
+        "campaign-optimization",
+        "multi-platform",
+        "google-ads",
+        "meta-ads",
+        "linkedin-ads",
+        "tiktok-ads",
+        "campaign-management",
+        "performance-analysis"
+      ]
+    },
+    {
+      "name": "bountydotnew-bounty-new",
+      "source": {
+        "source": "github",
+        "repo": "bountydotnew/bounty.new"
+      },
+      "description": "Complete Convex + Next.js workflow for Stripe payments, including subscriptions, webhooks, checkout UI, and testing utilities.",
+      "category": "business_ops",
+      "tags": [
+        "payments",
+        "stripe",
+        "subscription",
+        "convex",
+        "next.js",
+        "subscriptions"
+      ]
+    },
+    {
+      "name": "okx-onchainos-skills-8",
+      "source": {
+        "source": "github",
+        "repo": "okx/onchainos-skills"
+      },
+      "description": "On-chain skill implementing HTTP 402 payment protocol for OKX, enabling pay-per-use services and transaction-based billing.",
+      "category": "business_ops",
+      "tags": [
+        "payment-protocol",
+        "transaction-billing",
+        "commerce",
+        "okx",
+        "payment",
+        "http-402",
+        "billing"
+      ]
+    },
+    {
+      "name": "paid-tw-skills",
+      "source": {
+        "source": "github",
+        "repo": "paid-tw/skills"
+      },
+      "description": "Skills for integrating Taiwan-based payment platforms: Blue New Money Flow, Green Interface ECPay, and Unified Money Flow PAYUNi. For building payment systems.",
+      "category": "business_ops",
+      "tags": [
+        "payment-integration",
+        "fintech",
+        "localization",
+        "taiwan",
+        "payments",
+        "ecpay",
+        "payuni"
+      ]
+    },
+    {
+      "name": "stripe-ai",
+      "source": {
+        "source": "github",
+        "repo": "stripe/a"
+      },
+      "description": "Skill providing guidance on Stripe API best practices and payment integration patterns. Helps developers implement secure, efficient payment systems.",
+      "category": "business_ops",
+      "tags": [
+        "stripe",
+        "payment-integration",
+        "fintech",
+        "payments",
+        "best-practices",
+        "integration",
+        "api"
+      ]
+    },
+    {
+      "name": "tzannetosgiannis-x402-tools-claude",
+      "source": {
+        "source": "github",
+        "repo": "TzannetosGiannis/x402-tools-claude"
+      },
+      "description": "Claude Code plugin for payment-gated AI tools on the Base blockchain network. Integrates x402 protocol for monetized tool access.",
+      "category": "business_ops",
+      "tags": [
+        "web3",
+        "payment-gateway",
+        "crypto",
+        "blockchain",
+        "payment",
+        "base-network",
+        "x402",
+        "monetization"
+      ]
+    },
+    {
+      "name": "slamb2k-agent-smith",
+      "source": {
+        "source": "github",
+        "repo": "slamb2k/agent-smith"
+      },
+      "description": "Claude Code skill for intelligent financial management and budgeting with PocketSmith API integration.",
+      "category": "business_ops",
+      "tags": [
+        "finance",
+        "budgeting",
+        "personal-finance",
+        "pocketsmith",
+        "money management",
+        "api"
+      ]
+    },
+    {
+      "name": "agentmc15-polymarket-trader-1",
+      "source": {
+        "source": "github",
+        "repo": "agentmc15/polymarket-trader"
+      },
+      "description": "Integration layer for accessing and managing Polymarket prediction market data and trading operations programmatically.",
+      "category": "business_ops",
+      "tags": [
+        "api-integration",
+        "financial-data",
+        "prediction-markets",
+        "polymarket",
+        "api",
+        "integration",
+        "trading",
+        "data"
+      ]
+    },
+    {
+      "name": "rudrankriyam-app-store-connect-cli-skills-17",
+      "source": {
+        "source": "github",
+        "repo": "rudrankriyam/app-store-connect-cli-skills"
+      },
+      "description": "Manage App Store pricing tiers, currency pricing, and region-specific pricing strategies. Automates PPP (Purchasing Power Parity) pricing configuration.",
+      "category": "business_ops",
+      "tags": [
+        "pricing-management",
+        "monetization",
+        "regional-pricing",
+        "pricing",
+        "tiers",
+        "currency",
+        "ppp-pricing"
+      ]
+    },
+    {
+      "name": "michaelmilton-pe-exec-plugin",
+      "source": {
+        "source": "github",
+        "repo": "michaelmilton/pe-exec-plugin"
+      },
+      "description": "Plugin providing insights into private equity executive decision-making patterns and frameworks for Claude Code.",
+      "category": "business_ops",
+      "tags": [
+        "financial-analysis",
+        "decision-support",
+        "industry-intelligence",
+        "private-equity",
+        "executive",
+        "decision-making",
+        "analysis",
+        "insights"
+      ]
+    },
+    {
+      "name": "wondelai-skills-17",
+      "source": {
+        "source": "github",
+        "repo": "wondelai/skills"
+      },
+      "description": "Jobs to be Done framework for understanding customer motivations, guiding product development and marketing strategy through outcome-focused thinking.",
+      "category": "business_ops",
+      "tags": [
+        "product-strategy",
+        "customer-research",
+        "framework",
+        "jtbd",
+        "jobs",
+        "product",
+        "strategy"
+      ]
+    },
+    {
+      "name": "koreal6803-finlab-ai",
+      "source": {
+        "source": "github",
+        "repo": "koreal6803/finlab-a"
+      },
+      "description": "Generate quantitative trading strategies and alpha-generating algorithms using AI-powered financial analysis. For quant traders and fintech developers building algorithmic trading systems.",
+      "category": "business_ops",
+      "tags": [
+        "quant-trading",
+        "financial-modeling",
+        "strategy-generation",
+        "quantitative",
+        "trading",
+        "alpha",
+        "strategy",
+        "fintech",
+        "algorithms"
+      ]
+    },
+    {
+      "name": "404kidwiz-claude-supercode-skills-3",
+      "source": {
+        "source": "github",
+        "repo": "404kidwiz/claude-supercode-skills"
+      },
+      "description": "Quantitative analysis skill for financial modeling, data analysis, and algorithmic development. Supports statistical analysis and portfolio optimization.",
+      "category": "business_ops",
+      "tags": [
+        "financial-analysis",
+        "data-science",
+        "modeling",
+        "quantitative",
+        "finance",
+        "analysis",
+        "algorithms"
+      ]
+    },
+    {
+      "name": "reggiechan74-vp-real-estate",
+      "source": {
+        "source": "github",
+        "repo": "reggiechan74/vp-real-estate"
+      },
+      "description": "Quantify damages from construction and proximity impacts including noise, dust, vibration, and business losses for real estate valuations.",
+      "category": "business_ops",
+      "tags": [
+        "real-estate-valuation",
+        "impact-assessment",
+        "business-analysis",
+        "real-estate",
+        "valuation",
+        "damages",
+        "construction-impact",
+        "assessment"
+      ]
+    },
+    {
+      "name": "anysiteio-cookbook",
+      "source": {
+        "source": "github",
+        "repo": "anysiteio/cookbook"
+      },
+      "description": "LinkedIn data analysis, ideal customer profile building, and prospect research skills for sales and marketing workflows.",
+      "category": "business_ops",
+      "tags": [
+        "sales-intelligence",
+        "data-analysis",
+        "marketing",
+        "linkedin",
+        "sales",
+        "research",
+        "data",
+        "prospects"
+      ]
+    },
+    {
+      "name": "cirra-ai-skills",
+      "source": {
+        "source": "github",
+        "repo": "cirra-ai/skills"
+      },
+      "description": "Skills and prompts for managing and optimizing Salesforce CRM organizations and configurations.",
+      "category": "business_ops",
+      "tags": [
+        "salesforce",
+        "crm",
+        "automation",
+        "sfdc",
+        "management"
+      ]
+    },
+    {
+      "name": "ehartye-hartye-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "ehartye/hartye-claude-plugins"
+      },
+      "description": "Claude Code plugins specialized for Salesforce development, customization, and automation.",
+      "category": "business_ops",
+      "tags": [
+        "salesforce-integration",
+        "crm-dev",
+        "org-tools",
+        "salesforce",
+        "claude-code",
+        "plugins",
+        "development",
+        "automation"
+      ]
+    },
+    {
+      "name": "flemx-agentforce-playground-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "flemx/agentforce-playground-claude-plugins"
+      },
+      "description": "Plugins for Salesforce Agentforce environment exploration and multi-agent development.",
+      "category": "business_ops",
+      "tags": [
+        "crm-integration",
+        "salesforce",
+        "agentforce",
+        "playground",
+        "crm"
+      ]
+    },
+    {
+      "name": "jaganpro-sf-skills-7",
+      "source": {
+        "source": "github",
+        "repo": "jaganpro/sf-skills"
+      },
+      "description": "AI skills for Salesforce API integrations and third-party connectivity. Enables Claude to design and implement integrations with external systems.",
+      "category": "business_ops",
+      "tags": [
+        "salesforce-automation",
+        "api-integration",
+        "salesforce",
+        "integration",
+        "api",
+        "connectivity"
+      ]
+    },
+    {
+      "name": "resciencelab-opc-skills",
+      "source": {
+        "source": "github",
+        "repo": "ReScienceLab/opc-skills"
+      },
+      "description": "Agent skills designed for solopreneurs and solo founders to automate business operations, marketing, and growth tasks.",
+      "category": "business_ops",
+      "tags": [
+        "business-automation",
+        "productivity",
+        "solo-business",
+        "solopreneur",
+        "automation",
+        "business",
+        "skills",
+        "startup"
+      ]
+    },
+    {
+      "name": "chjm-ai-stock-daily-analysis-skill",
+      "source": {
+        "source": "github",
+        "repo": "chjm-ai/stock-daily-analysis-skill"
+      },
+      "description": "AI skill for automated stock market analysis and daily trading insights, providing market intelligence for investment decisions.",
+      "category": "business_ops",
+      "tags": [
+        "finance",
+        "market-analysis",
+        "trading",
+        "stocks",
+        "analysis",
+        "market"
+      ]
+    },
+    {
+      "name": "sugarforever-01coder-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "sugarforever/01coder-agent-skills"
+      },
+      "description": "Skill for analyzing Chinese stock markets with real-time data, financial indicators, and investment analysis tools.",
+      "category": "business_ops",
+      "tags": [
+        "financial-analysis",
+        "market-data",
+        "china-stocks",
+        "stock-analysis",
+        "china",
+        "finance",
+        "investment"
+      ]
+    },
+    {
+      "name": "tradermonty-claude-trading-skills",
+      "source": {
+        "source": "github",
+        "repo": "tradermonty/claude-trading-skills"
+      },
+      "description": "Trading skill that analyzes US stock fundamentals, technicals, and valuations to support investment research and decision-making.",
+      "category": "business_ops",
+      "tags": [
+        "financial-analysis",
+        "trading",
+        "research",
+        "stock-analysis",
+        "equities",
+        "investing"
+      ]
+    },
+    {
+      "name": "liangdabiao-claude-code-stock-deep-research-agent",
+      "source": {
+        "source": "github",
+        "repo": "liangdabiao/claude-code-stock-deep-research-agen"
+      },
+      "description": "Deep research execution skill for stock analysis and financial research using Claude Code.",
+      "category": "business_ops",
+      "tags": [
+        "financial-analysis",
+        "research-agent",
+        "data-analysis",
+        "stock",
+        "research",
+        "finance",
+        "analysis",
+        "agent"
+      ]
+    },
+    {
+      "name": "telecomsxchangeapi-destinations-api-claude-plugin",
+      "source": {
+        "source": "github",
+        "repo": "TelecomsXChangeAPi/destinations-api-claude-plugin"
+      },
+      "description": "Global telecommunications database plugin providing MCC/MNC codes, E.164/E.212 mapping, and carrier billing data integration.",
+      "category": "business_ops",
+      "tags": [
+        "telecom-integration",
+        "carrier-data",
+        "api-plugin",
+        "telecom",
+        "api",
+        "mcc",
+        "mnc",
+        "carrier-billing"
+      ]
+    },
+    {
+      "name": "gemgalawala-telecom-ops-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "gemgalawala/telecom-ops-claude-code-plugins"
+      },
+      "description": "Streamlines telecom network operations with intent parsing and O2-IMS status monitoring for telecom teams.",
+      "category": "business_ops",
+      "tags": [
+        "telecom",
+        "operations",
+        "network-monitoring",
+        "network-management",
+        "intent-parsing"
+      ]
+    },
+    {
+      "name": "sinotrade-shioaji",
+      "source": {
+        "source": "github",
+        "repo": "Sinotrade/Shioaj"
+      },
+      "description": "Cross-platform securities trading API supporting real-time market data and order execution on Taiwan stock exchange.",
+      "category": "business_ops",
+      "tags": [
+        "trading-api",
+        "finance",
+        "trading",
+        "api",
+        "stocks",
+        "cross-platform"
+      ]
+    },
+    {
+      "name": "jeremylongshore-claude-code-plugins-plus-skills",
+      "source": {
+        "source": "github",
+        "repo": "jeremylongshore/claude-code-plugins-plus-skills"
+      },
+      "description": "Skill for developing and validating quantitative trading strategies with historical performance analysis and backtesting frameworks.",
+      "category": "business_ops",
+      "tags": [
+        "finance-tools",
+        "data-analysis",
+        "strategy-development",
+        "trading",
+        "backtesting",
+        "quantitative",
+        "strategies",
+        "finance"
+      ]
+    },
+    {
+      "name": "marketcalls-vectorbt-backtesting-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "marketcalls/vectorbt-backtesting-skills"
+      },
+      "description": "Expert skill for advanced vectorbt backtesting workflows, strategy development, and performance metrics interpretation.",
+      "category": "business_ops",
+      "tags": [
+        "trading-analysis",
+        "strategy-development",
+        "quant-expert",
+        "backtesting",
+        "trading-strategies",
+        "vectorbt",
+        "quantitative-analysis",
+        "expert-analysis"
+      ]
+    }
+  ]
+}
